@@ -1,10 +1,13 @@
-# Europe Crime Analysis Dashboard 🕵️‍♂️🔍📊
+#  Crime Analysis Dashboard 🕵️‍♂️🔍📊
 
 Welcome to the Europe Crime Analysis Dashboard! This Power BI dashboard provides comprehensive insights into crime trends across Europe, enabling users to understand and analyze various aspects of reported crimes.
 
 ## Key Performance Indicators (KPIs) 📈
 - **Total Crimes**: Sum of all reported crimes in the dataset.
 - **Total Resolved and Unresolved Crimes**: Distinction between resolved and unresolved crimes, offering an overview of the overall resolution rate.
+<img width="1183" height="660" alt="image" src="https://github.com/user-attachments/assets/2a2e2488-8be8-4553-b126-5c12eba8a78a" />
+
+<img width="1065" height="605" alt="image" src="https://github.com/user-attachments/assets/7e688adf-6f8c-48e2-9e6b-153527d6e6ae" />
 
 ## Crime Distribution Analysis 📅
 - **Crime Distribution by Year and Yearly Changes**: Analysis of crimes categorized by year, including insights into the year-over-year changes.
