@@ -14,12 +14,5 @@ Welcome to the Europe Crime Analysis Dashboard! This Power BI dashboard provides
 - **Crimes by Country**: Examination of crimes categorized by the country where they occurred.
 - **Monthly Crime Trend Analysis**: Analysis of the monthly crime trend, accompanied by the percentage variance to highlight fluctuations.
 
-## Dashboard Preview 📸
-![Report](https://github.com/Aakashdeep-Srivastava/Europe-Crime-Analysis/blob/main/Report.png)
-![Details](https://github.com/Aakashdeep-Srivastava/Europe-Crime-Analysis/blob/main/Details.png)
-
-## Quick Links 🚀
-- [GitHub Repository](https://github.com/Aakashdeep-Srivastava/Europe-Crime-Analysis): Explore the codebase and contribute to the project.
-- [Live Dashboard](https://www.novypro.com/project/europe-crime-analysis-report): Access the live version of the dashboard for real-time insights.
 
 Happy analyzing! 🕵️‍♂️🔍📊
